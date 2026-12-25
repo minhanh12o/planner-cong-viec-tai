@@ -1,9 +1,9 @@
 {
- "version": "1.1.0",
- "notes": "Lịch ngày, tuần, tháng nối hai chiều với Google Calendar. Đồng bộ mọi máy qua Google Sheet. Màn Chung: ngày của nhau, lịch chung, mục tiêu chung. Thêm sự kiện bằng một câu tiếng Việt. Cập nhật xong, vào Cài đặt, Đồng bộ và dán mã ghép.",
+ "version": "1.2.0",
+ "notes": "Lịch đăng nhập thẳng bằng Google: vào Lịch, bấm Đăng nhập bằng Google, mọi lịch của bạn hiện ra với đúng màu. Thêm, sửa, xóa ở đâu bên kia cũng đổi theo. Lịch không còn cần mã ghép. Thói quen, ly nước, tâm trạng và mục tiêu tách riêng, đồng bộ bằng Google Sheet nếu muốn.",
  "android": {
-  "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.1.0/Planner-Android.apk",
-  "sha256": "9f385988249bb2c74a87f9bb86d4f5fa68dbc7f3de6821d4e7c233079969e5e6",
-  "size": 1450605
+  "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.2.0/Planner-Android.apk",
+  "sha256": "698af6a830ab4683d89c9548779bc4eeed59ea974dc28c7b39fc3439595274fb",
+  "size": 1732487
  }
 }

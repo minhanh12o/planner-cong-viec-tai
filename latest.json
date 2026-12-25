@@ -1,19 +1,19 @@
 {
- "version": "1.1.0",
- "notes": "Lịch ngày, tuần, tháng nối hai chiều với Google Calendar. Đồng bộ mọi máy qua Google Sheet. Màn Chung: ngày của nhau, lịch chung, mục tiêu chung. Thêm sự kiện bằng một câu tiếng Việt. Cập nhật xong, vào Cài đặt, Đồng bộ và dán mã ghép.",
- "pub_date": "2026-12-25T03:56:51.245Z",
+ "version": "1.2.0",
+ "notes": "Lịch đăng nhập thẳng bằng Google: vào Lịch, bấm Đăng nhập bằng Google, mọi lịch của bạn hiện ra với đúng màu. Thêm, sửa, xóa ở đâu bên kia cũng đổi theo. Lịch không còn cần mã ghép. Thói quen, ly nước, tâm trạng và mục tiêu tách riêng, đồng bộ bằng Google Sheet nếu muốn.",
+ "pub_date": "2026-12-25T07:26:56.797Z",
  "platforms": {
   "windows-x86_64": {
-   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.1.0/Planner-Windows.exe",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDBZQ2FyT1F5Q1BhMDZIMzZmTml2M2VUcENnRmxkSFlmNWVSU2w4QzJxM0lBcjNEODNuV0laY1NhL25UTXh5YVFGQ1VHNTNFb0syMy9JM1Z6cWZTNHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTcwOTg3CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2NfMS4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS4wCnNhSFZoODNCS1BWdmhyU000cmlJVkJNM2xvR0JMa1dYUmdjQzJhVjA0YkxQZ0hEb0NVZlNyNlFlZ1VLR01ONmh2VmRMYXJTQk5XUDIySGhmVnlXUkFRPT0K"
+   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.2.0/Planner-Windows.exe",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDIvSXc0WmQxY0w5YTlNZzBFeDJncktiWmpaSlAyWnJpTnBEVTZGdGRuRWJ3Q0VSd3hHL0FORjlZSmNtL1phOXUzcVhhNkQ0cG1laW5qODZsMFZpc2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgzNTQ3CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2NfMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wCnpUWkV3NVhnUVZGTTRRM1FSTFhPM1ROblV5bnZaUzE0OUFOcnp4MVpneTRwZ1owaVhBdFZpNEhPMENKd1BCbE5kVVJrdTg2S2xoSkxoSU13aURsaEJnPT0K"
   },
   "darwin-aarch64": {
-   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.1.0/Planner-Mac.app.tar.gz",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDk4Q1B3S2dBOHF5bmsyR3RrcWNTMDdPeXVmZFozeXlSVWlaUnhOd3JLOXAvYmtydDBQdXZ6aDM4eHpTL1FKOXVqQjFxb2lEQkVFcEhxKzhJSE5NM0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTcwODk3CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2MuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4wCnZBUEt4TlNYS3NNS2lmNElGS2xGSDNnUGFBNmFlYkZUK2JOeXVGOElPWVgrdm52VUpJRm9NSjZaYzVKNStITVFXSnZ3OXJ0WkZZK2pqcHRzWTA5L0NBPT0K"
+   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.2.0/Planner-Mac.app.tar.gz",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVHo1Y3N4T1RNbTd2NEx0V1N6R0E4QjlOSVRPbkMvL1k2QzJJT2pQZmY5Vm9TYTJMTzdTb2F2QkhiYkhIRzY4b3EvOUtjRmJLMXJRajErOUk5WVF6U3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgzNDg3CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2MuYXBwLnRhci5negl2ZXJzaW9uOjEuMi4wCjlTR3kxOGhGOTZTVTBvZVBKMFNkcmloVUNNLzEyNVdKSFhURmdsRHNxWGVDRTJNTmQ2ZlM1MmZueDl4d3pvM0VEMDJVeXhaNG5GYXNCZzMzOUw2dER3PT0K"
   },
   "darwin-x86_64": {
-   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.1.0/Planner-Mac.app.tar.gz",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDk4Q1B3S2dBOHF5bmsyR3RrcWNTMDdPeXVmZFozeXlSVWlaUnhOd3JLOXAvYmtydDBQdXZ6aDM4eHpTL1FKOXVqQjFxb2lEQkVFcEhxKzhJSE5NM0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTcwODk3CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2MuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4wCnZBUEt4TlNYS3NNS2lmNElGS2xGSDNnUGFBNmFlYkZUK2JOeXVGOElPWVgrdm52VUpJRm9NSjZaYzVKNStITVFXSnZ3OXJ0WkZZK2pqcHRzWTA5L0NBPT0K"
+   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.2.0/Planner-Mac.app.tar.gz",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVHo1Y3N4T1RNbTd2NEx0V1N6R0E4QjlOSVRPbkMvL1k2QzJJT2pQZmY5Vm9TYTJMTzdTb2F2QkhiYkhIRzY4b3EvOUtjRmJLMXJRajErOUk5WVF6U3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgzNDg3CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2MuYXBwLnRhci5negl2ZXJzaW9uOjEuMi4wCjlTR3kxOGhGOTZTVTBvZVBKMFNkcmloVUNNLzEyNVdKSFhURmdsRHNxWGVDRTJNTmQ2ZlM1MmZueDl4d3pvM0VEMDJVeXhaNG5GYXNCZzMzOUw2dER3PT0K"
   }
  }
 }
