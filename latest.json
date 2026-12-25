@@ -1,19 +1,19 @@
 {
- "version": "1.2.0",
- "notes": "Lịch đăng nhập thẳng bằng Google: vào Lịch, bấm Đăng nhập bằng Google, mọi lịch của bạn hiện ra với đúng màu. Thêm, sửa, xóa ở đâu bên kia cũng đổi theo. Lịch không còn cần mã ghép. Thói quen, ly nước, tâm trạng và mục tiêu tách riêng, đồng bộ bằng Google Sheet nếu muốn.",
- "pub_date": "2026-12-25T07:26:56.797Z",
+ "version": "1.3.0",
+ "notes": "Đăng nhập Google là thói quen, ly nước và việc đã xong ở máy khác tự về, không cần mã ghép. Nối Samsung Health: bước đi, buổi tập và giấc ngủ từ đồng hồ tự điền vào thói quen, có biểu đồ từng tuần. Mac: có nút đưa app vào Applications để cập nhật được.",
+ "pub_date": "2026-12-25T09:17:03.425Z",
  "platforms": {
   "windows-x86_64": {
-   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.2.0/Planner-Windows.exe",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDIvSXc0WmQxY0w5YTlNZzBFeDJncktiWmpaSlAyWnJpTnBEVTZGdGRuRWJ3Q0VSd3hHL0FORjlZSmNtL1phOXUzcVhhNkQ0cG1laW5qODZsMFZpc2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgzNTQ3CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2NfMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wCnpUWkV3NVhnUVZGTTRRM1FSTFhPM1ROblV5bnZaUzE0OUFOcnp4MVpneTRwZ1owaVhBdFZpNEhPMENKd1BCbE5kVVJrdTg2S2xoSkxoSU13aURsaEJnPT0K"
+   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.3.0/Planner-Windows.exe",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDcvb2lPQmprWEMrZGFMNlpWaG5JWG82RzBlMlBRVVJVWUNJZjhaVWU2Zzh5bWM3NGhZOXh2bXhEa0djZXRqeFdnZ1YzMFROb2Z3MkhOV0tlOENMaVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkwMjAzCWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2NfMS4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4wCnpFczB3eVByK0RpWDA3ZkZ1MVdidW83cXJqRVJCR1kzZW9TbThVTUk2RzF3VHI4L0lWM1dzTVM3Y3JOOVpqVStzWTdNSmRDZnRzQzJEV2REQm1ERUFnPT0K"
   },
   "darwin-aarch64": {
-   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.2.0/Planner-Mac.app.tar.gz",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVHo1Y3N4T1RNbTd2NEx0V1N6R0E4QjlOSVRPbkMvL1k2QzJJT2pQZmY5Vm9TYTJMTzdTb2F2QkhiYkhIRzY4b3EvOUtjRmJLMXJRajErOUk5WVF6U3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgzNDg3CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2MuYXBwLnRhci5negl2ZXJzaW9uOjEuMi4wCjlTR3kxOGhGOTZTVTBvZVBKMFNkcmloVUNNLzEyNVdKSFhURmdsRHNxWGVDRTJNTmQ2ZlM1MmZueDl4d3pvM0VEMDJVeXhaNG5GYXNCZzMzOUw2dER3PT0K"
+   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.3.0/Planner-Mac.app.tar.gz",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDRUMnFUblEyTzU3RmFsZUdBN0dLUWp2SmNVSHRXL1FRM1I5bEJuL2pQb1VObi9PTGJPUGJ5bmZtOUQzMTkvU1hoWTZxL2RCQ3VCblNkS2RaMjR5MWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkwMTAyCWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2MuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4wCmJFZmdzcVByRnc1NVNyNTA4R21IVXFQOVJ6WHdENEtqMC9hN084NjdiWHlBSzg4aitWTWRHbW1wZ3ZSK1p3cTVzQ290RHVmQTZjVzJTZjRObGhwREJBPT0K"
   },
   "darwin-x86_64": {
-   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.2.0/Planner-Mac.app.tar.gz",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVHo1Y3N4T1RNbTd2NEx0V1N6R0E4QjlOSVRPbkMvL1k2QzJJT2pQZmY5Vm9TYTJMTzdTb2F2QkhiYkhIRzY4b3EvOUtjRmJLMXJRajErOUk5WVF6U3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgzNDg3CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2MuYXBwLnRhci5negl2ZXJzaW9uOjEuMi4wCjlTR3kxOGhGOTZTVTBvZVBKMFNkcmloVUNNLzEyNVdKSFhURmdsRHNxWGVDRTJNTmQ2ZlM1MmZueDl4d3pvM0VEMDJVeXhaNG5GYXNCZzMzOUw2dER3PT0K"
+   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.3.0/Planner-Mac.app.tar.gz",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDRUMnFUblEyTzU3RmFsZUdBN0dLUWp2SmNVSHRXL1FRM1I5bEJuL2pQb1VObi9PTGJPUGJ5bmZtOUQzMTkvU1hoWTZxL2RCQ3VCblNkS2RaMjR5MWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkwMTAyCWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2MuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4wCmJFZmdzcVByRnc1NVNyNTA4R21IVXFQOVJ6WHdENEtqMC9hN084NjdiWHlBSzg4aitWTWRHbW1wZ3ZSK1p3cTVzQ290RHVmQTZjVzJTZjRObGhwREJBPT0K"
   }
  }
 }
