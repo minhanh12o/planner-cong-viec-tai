@@ -4,9 +4,9 @@ File cài cho máy trong nhà. Chỉ cần cài tay lần đầu, các bản sau
 
 | Máy | Tải |
 |---|---|
-| Điện thoại, máy tính bảng Android | [Planner-Android.apk](https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.0.0/Planner-Android.apk) |
-| Windows | [Planner-Windows.exe](https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.0.0/Planner-Windows.exe) |
-| Mac (chip Apple và Intel) | [Planner-Mac.dmg](https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.0.0/Planner-Mac.dmg) |
+| Điện thoại, máy tính bảng Android | [Planner-Android.apk](https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.1.0/Planner-Android.apk) |
+| Windows | [Planner-Windows.exe](https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.1.0/Planner-Windows.exe) |
+| Mac (chip Apple và Intel) | [Planner-Mac.dmg](https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.1.0/Planner-Mac.dmg) |
 
 App không có trên cửa hàng nên lần đầu máy sẽ hỏi lại. Chỉ bỏ qua cảnh báo với file tải từ đúng trang này.
 
@@ -16,4 +16,4 @@ App không có trên cửa hàng nên lần đầu máy sẽ hỏi lại. Chỉ 
 
 **Mac.** Mở file dmg, kéo app vào Applications rồi mở. Khi máy báo chưa kiểm tra được, đóng bảng đó, vào Cài đặt hệ thống → Quyền riêng tư và bảo mật, kéo xuống và bấm **Vẫn mở**.
 
-Dữ liệu nằm trong từng máy. Gỡ app là mất dữ liệu của máy đó.
+Dữ liệu nằm trong từng máy cho tới khi bạn nối đồng bộ (Cài đặt → Đồng bộ). Chưa nối mà gỡ app là mất dữ liệu của máy đó.

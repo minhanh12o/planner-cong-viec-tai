@@ -1,19 +1,19 @@
 {
- "version": "1.0.0",
- "notes": "Bản đầu tiên: thói quen nở thành vườn, ly nước, tâm trạng, ba việc trong ngày, điểm và cây lớn dần, 12 màu.",
- "pub_date": "2026-12-24T14:53:32.423Z",
+ "version": "1.1.0",
+ "notes": "Lịch ngày, tuần, tháng nối hai chiều với Google Calendar. Đồng bộ mọi máy qua Google Sheet. Màn Chung: ngày của nhau, lịch chung, mục tiêu chung. Thêm sự kiện bằng một câu tiếng Việt. Cập nhật xong, vào Cài đặt, Đồng bộ và dán mã ghép.",
+ "pub_date": "2026-12-25T03:56:51.245Z",
  "platforms": {
   "windows-x86_64": {
-   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.0.0/Planner-Windows.exe",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDRqd1ZvOWdLWXVCL1lqQVhKWFJlMDhHZGNBWkhZYUtlZjdkVFBsQ01UeGIzTnV2eHpyd1NOMy9IQVE5bmFmYnhvZUFkQWZYYmpJZ3RQQXNWZlVpUmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIzOTE0CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2NfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCm1Kd3hBWXZPOWp1RHB2QVJOY2JnS1NET1YyemtFN09UK1VnREFscDhzV2NQVi9HQVRXTTQ3QXdxanVtSHl3NHhCQldhK21QUWFaajRoSzFVTjRycUNBPT0K"
+   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.1.0/Planner-Windows.exe",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDBZQ2FyT1F5Q1BhMDZIMzZmTml2M2VUcENnRmxkSFlmNWVSU2w4QzJxM0lBcjNEODNuV0laY1NhL25UTXh5YVFGQ1VHNTNFb0syMy9JM1Z6cWZTNHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTcwOTg3CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2NfMS4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS4wCnNhSFZoODNCS1BWdmhyU000cmlJVkJNM2xvR0JMa1dYUmdjQzJhVjA0YkxQZ0hEb0NVZlNyNlFlZ1VLR01ONmh2VmRMYXJTQk5XUDIySGhmVnlXUkFRPT0K"
   },
   "darwin-aarch64": {
-   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.0.0/Planner-Mac.app.tar.gz",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDFnZS9neEtiTTYrVi9Ic2h0N3RFeGgvZ0lKOHRIaVZqSzYvV2ZzVDR3YWtrcVh6WXl1RWdmRWROOS95NXRqSWI0Ylc2N2psYVJNQVFQTk5tckY2cVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIzNDg4CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2MuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCkMyTk1mNmo3Zm1NTU81YzNsYXAwSkJQL2tRbHIvOE4wcS9LUXlaQWU2WmhKYXQ4emNyZlVVT24wcjVFYWJVSjNZTzJNOGhweUp3TTBXczF2d1g1a0FnPT0K"
+   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.1.0/Planner-Mac.app.tar.gz",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDk4Q1B3S2dBOHF5bmsyR3RrcWNTMDdPeXVmZFozeXlSVWlaUnhOd3JLOXAvYmtydDBQdXZ6aDM4eHpTL1FKOXVqQjFxb2lEQkVFcEhxKzhJSE5NM0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTcwODk3CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2MuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4wCnZBUEt4TlNYS3NNS2lmNElGS2xGSDNnUGFBNmFlYkZUK2JOeXVGOElPWVgrdm52VUpJRm9NSjZaYzVKNStITVFXSnZ3OXJ0WkZZK2pqcHRzWTA5L0NBPT0K"
   },
   "darwin-x86_64": {
-   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.0.0/Planner-Mac.app.tar.gz",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDFnZS9neEtiTTYrVi9Ic2h0N3RFeGgvZ0lKOHRIaVZqSzYvV2ZzVDR3YWtrcVh6WXl1RWdmRWROOS95NXRqSWI0Ylc2N2psYVJNQVFQTk5tckY2cVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIzNDg4CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2MuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCkMyTk1mNmo3Zm1NTU81YzNsYXAwSkJQL2tRbHIvOE4wcS9LUXlaQWU2WmhKYXQ4emNyZlVVT24wcjVFYWJVSjNZTzJNOGhweUp3TTBXczF2d1g1a0FnPT0K"
+   "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.1.0/Planner-Mac.app.tar.gz",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWQ2TWFmbEFjVDk4Q1B3S2dBOHF5bmsyR3RrcWNTMDdPeXVmZFozeXlSVWlaUnhOd3JLOXAvYmtydDBQdXZ6aDM4eHpTL1FKOXVqQjFxb2lEQkVFcEhxKzhJSE5NM0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTcwODk3CWZpbGU6UGxhbm5lciBjw7RuZyB2aeG7h2MuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4wCnZBUEt4TlNYS3NNS2lmNElGS2xGSDNnUGFBNmFlYkZUK2JOeXVGOElPWVgrdm52VUpJRm9NSjZaYzVKNStITVFXSnZ3OXJ0WkZZK2pqcHRzWTA5L0NBPT0K"
   }
  }
 }

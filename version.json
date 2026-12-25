@@ -1,9 +1,9 @@
 {
- "version": "1.0.0",
- "notes": "Bản đầu tiên: thói quen nở thành vườn, ly nước, tâm trạng, ba việc trong ngày, điểm và cây lớn dần, 12 màu.",
+ "version": "1.1.0",
+ "notes": "Lịch ngày, tuần, tháng nối hai chiều với Google Calendar. Đồng bộ mọi máy qua Google Sheet. Màn Chung: ngày của nhau, lịch chung, mục tiêu chung. Thêm sự kiện bằng một câu tiếng Việt. Cập nhật xong, vào Cài đặt, Đồng bộ và dán mã ghép.",
  "android": {
-  "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.0.0/Planner-Android.apk",
-  "sha256": "6004a719c215e3c6be58eaa5b207bf9ae4e8b80dc0c2c950806411d796eeeedd",
-  "size": 1432053
+  "url": "https://github.com/minhanh12o/planner-cong-viec-tai/raw/main/ban/1.1.0/Planner-Android.apk",
+  "sha256": "9f385988249bb2c74a87f9bb86d4f5fa68dbc7f3de6821d4e7c233079969e5e6",
+  "size": 1450605
  }
 }
